@@ -16,7 +16,8 @@ The development roadmap. Make sure to read this before you request a new feature
 - Add `import` command group for importing from JSON or Msgpack files (useful for when switching between storage formats)
 - Add bash completion script
 - Add zsh completion script
-
+- In `status` command, show date in format HH:MM:ss yyyy-mm-dd if its been over a day, otherwise show humanized format
+ 
 ### Architecture ###
 
 - ~~Switch to Go Modules (remove dep)~~
