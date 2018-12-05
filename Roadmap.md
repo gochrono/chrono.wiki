@@ -1,17 +1,25 @@
-The development roadmap. Make sure to read this before you request a feature.
+The development roadmap. Make sure to read this before you request a new feature.
 
 ### CLI ###
 
-- Add interval rounding
-- Add report command for getting total time spent on projects
+- ~~Add interval rounding~~
+- ~~Add report command for getting total time spent on projects~~
 - Configurable colors
 - Add `--no-color` flag
-- Add filter by tags to log
-- Pass format string to `status`
+- ~~Add filter by tags to log~~
+- ~~Pass format string to `status`~~
+- Add `projects` command for viewing a list of all used projects
+- Add filtering by project to `log` command
+- Allow different storage formats (start with Msgpack or JSON)
+- Add config file support for storage format
+- Add `export` command group for exporting to JSON or external service (like Zoho Projects)
+- Add `import` command group for importing from JSON or Msgpack files (useful for when switching between storage formats)
+- Add bash completion script
+- Add zsh completion script
 
 ### Architecture ###
 
-- Switch to Go Modules (remove dep)
+- ~~Switch to Go Modules (remove dep)~~
 
 ### Meta ###
 
@@ -22,4 +30,4 @@ The development roadmap. Make sure to read this before you request a feature.
 ### Future Plans ###
 
 - Add sync command for interacting with server (for central storage of frames)
-- Add upload command for uploading time to external time trackers
+
