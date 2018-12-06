@@ -27,6 +27,7 @@ The development roadmap. Make sure to read this before you request a new feature
 - Add contributors guide & guidelines
 - Add Issue template
 - Add Feature Request template
+- Fix preview.gif (scale up to actually show text)
 
 ### Future Plans ###
 
