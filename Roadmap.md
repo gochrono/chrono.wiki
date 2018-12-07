@@ -10,7 +10,6 @@ The development roadmap. Make sure to read this before you request a new feature
 - ~~Pass format string to `status`~~
 - Add `projects` command for viewing a list of all used projects
 - Add filtering by project to `log` command
-- Allow different storage formats (start with Msgpack or JSON)
 - Add config file support for storage format
 - Add `export` command group for exporting to JSON or external service (like Zoho Projects)
 - Add `import` command group for importing from JSON or Msgpack files (useful for when switching between storage formats)
@@ -23,6 +22,15 @@ The development roadmap. Make sure to read this before you request a new feature
 ### Architecture ###
 
 - ~~Switch to Go Modules (remove dep)~~
+- Allow different storage formats (start with Msgpack or JSON)
+    - ~~start~~
+    - ~~stop~~
+    - ~~log~~
+    - ~~status~~
+    - edit
+    - report
+    - notes
+    - tags
 
 ### Meta ###
 
