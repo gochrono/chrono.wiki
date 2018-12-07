@@ -22,15 +22,7 @@ The development roadmap. Make sure to read this before you request a new feature
 ### Architecture ###
 
 - ~~Switch to Go Modules (remove dep)~~
-- Allow different storage formats (start with Msgpack or JSON)
-    - ~~start~~
-    - ~~stop~~
-    - ~~log~~
-    - ~~status~~
-    - edit
-    - report
-    - notes
-    - tags
+- Add support for JSON storage system
 
 ### Meta ###
 
