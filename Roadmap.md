@@ -17,7 +17,9 @@ The development roadmap. Make sure to read this before you request a new feature
 - Add bash completion script
 - Add zsh completion script
 - In `status` command, show date in format HH:MM:ss yyyy-mm-dd if its been over a day, otherwise show humanized format
- 
+- Add `remove` command to delete frames
+- Add `clear` command to drop current state without creating a new frame
+
 ### Architecture ###
 
 - ~~Switch to Go Modules (remove dep)~~
