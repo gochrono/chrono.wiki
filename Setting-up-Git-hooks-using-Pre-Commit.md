@@ -12,4 +12,5 @@ $ pip install --user pipenv
 Next setup the virtual env and install the required packages:
 ``` bash
 $ pipenv install
+$ pipenv run pre-commit install
 ```
