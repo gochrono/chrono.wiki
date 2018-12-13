@@ -19,6 +19,8 @@ The development roadmap. Make sure to read this before you request a new feature
 ### Architecture ###
 
 - Refactor storage system to reuse Frames
+- Switch to GetStorage (returns StateStorage & FramesStorage)
+- Switch to SaveStorage?
 
 ### Meta ###
 
