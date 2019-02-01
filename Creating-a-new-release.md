@@ -1,4 +1,6 @@
-First make an annotated and signed tag
+Update CHANGELOG.md [Unreleased] section to new version number
+
+Next make an annotated and signed tag
 
 ``` bash
 git tag v{major}.{minor}.{bugfix} -sa -m '{major}.{minor}.{bugfix} release'
