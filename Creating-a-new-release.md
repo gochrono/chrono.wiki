@@ -8,5 +8,6 @@ git tag v{major}.{minor}.{bugfix} -sa -m '{major}.{minor}.{bugfix} release'
 
 Then use goreleaser to deploy release
 ``` bash
+export GOPATH=~/go
 goreleaser release --rm-dist
 ``` 
